@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Management</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <h2>Warmup Task</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="customers.html" class="active">Customers</a>
+        </div>
+
+    </nav>
+
+    <main class="container">
+
+        <h1>Customer Management</h1>
+
+        <p>Add new customers and manage existing customers.</p>
+
+        <section class="form-card">
+
+            <h2>Add New Customer</h2>
+
+            <form id="customerForm">
+
+                <label for="firstName">First Name</label>
+
+                <input
+                    type="text"
+                    id="firstName"
+                    placeholder="Enter first name"
+                    required
+                    maxlength="100"
+                >
+
+                <label for="lastName">Last Name</label>
+
+                <input
+                    type="text"
+                    id="lastName"
+                    placeholder="Enter last name"
+                    required
+                    maxlength="100"
+                >
+
+                <label for="phoneNumber">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="phoneNumber"
+                    placeholder="Enter phone number"
+                    required
+                    maxlength="20"
+                    pattern="[0-9+() -]+"
+                >
+
+                <button type="submit" class="btn">
+                    Add Customer
+                </button>
+
+            </form>
+
+            <p id="customerMessage" class="message"></p>
+
+        </section>
+
+        <section class="table-card">
+
+            <h2>Customer List</h2>
+
+            <button
+                type="button"
+                onclick="loadCustomers()"
+                class="btn refresh-btn"
+            >
+                Refresh Customers
+            </button>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>First Name</th>
+                            <th>Last Name</th>
+                            <th>Phone Number</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="customerTableBody"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/customers.js"></script>
+
+</body>
+</html>
